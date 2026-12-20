@@ -1,0 +1,497 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aksharam — Malayalam Script Explorer</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript -->
+    <script src="data.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav class="navbar">
+        <a href="#" class="logo">അക്ഷരം.</a>
+
+        <div class="nav-links">
+            <a href="#explore">Explore</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <header class="hero">
+
+        <div class="hero-content">
+            <p class="eyebrow">AN INTERACTIVE MALAYALAM LEARNING EXPERIENCE</p>
+
+            <h1>Every letter has a story.</h1>
+
+            <p class="hero-malayalam">
+                മലയാളം പഠിക്കാം.
+            </p>
+
+            <p class="hero-description">
+                Discover how Malayalam writing works.
+                Explore letters, build syllables and learn to read
+                through interactive activities.
+            </p>
+
+            <button id="startButton" class="primary-button">
+                Start exploring →
+            </button>
+        </div>
+
+        <div class="hero-preview">
+            <p class="eyebrow">THE MALAYALAM SCRIPT</p>
+
+            <div class="preview-letters">
+                അ ആ ഇ ഈ
+            </div>
+
+            <div class="preview-letters">
+                ക ഖ ഗ ഘ
+            </div>
+
+            <div class="preview-letters">
+                മ യ ര ല
+            </div>
+
+            <p class="preview-caption">
+                A beautiful script with a unique structure.
+            </p>
+        </div>
+
+    </header>
+
+
+    <!-- EXPLORATION MODULES -->
+
+    <main>
+
+        <section class="explore-section" id="explore">
+
+            <div class="section-heading">
+                <p class="eyebrow">START LEARNING</p>
+
+                <h2>Explore the script.</h2>
+
+                <p>
+                    Five interactive spaces to help you understand
+                    and read Malayalam.
+                </p>
+            </div>
+
+            <div class="module-grid">
+
+                <a href="#letter-lab" class="module-card">
+                    <span class="module-number">01</span>
+                    <h3>Letter Lab</h3>
+                    <p>
+                        Discover Malayalam vowels and consonants.
+                    </p>
+                    <span class="module-arrow">Explore →</span>
+                </a>
+
+                <a href="#syllable-builder" class="module-card">
+                    <span class="module-number">02</span>
+                    <h3>Syllable Builder</h3>
+                    <p>
+                        Combine consonants and vowel signs.
+                    </p>
+                    <span class="module-arrow">Explore →</span>
+                </a>
+
+                <a href="#conjunct-lab" class="module-card">
+                    <span class="module-number">03</span>
+                    <h3>Conjunct Lab</h3>
+                    <p>
+                        Understand how consonants combine.
+                    </p>
+                    <span class="module-arrow">Explore →</span>
+                </a>
+
+                <a href="#chillu-corner" class="module-card">
+                    <span class="module-number">04</span>
+                    <h3>Chillu Corner</h3>
+                    <p>
+                        Discover special Malayalam chillu letters.
+                    </p>
+                    <span class="module-arrow">Explore →</span>
+                </a>
+
+                <a href="#reading-game" class="module-card">
+                    <span class="module-number">05</span>
+                    <h3>Speed Reading</h3>
+                    <p>
+                        Test your Malayalam reading skills.
+                    </p>
+                    <span class="module-arrow">Explore →</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- MODULE 01: LETTER LAB -->
+
+        
+<!-- MODULE 01: LETTER LAB -->
+
+<section class="lesson-section" id="letter-lab">
+
+    <div class="section-heading">
+        <p class="eyebrow">MODULE 01</p>
+        <h2>Letter Lab</h2>
+        <p>
+            Explore the Malayalam alphabet. Select any letter
+            to inspect it.
+        </p>
+    </div>
+
+    <div class="alphabet-explorer">
+
+        <div class="alphabet-groups">
+
+            <div class="alphabet-group">
+                <h3>Vowels</h3>
+                <div id="vowelGrid" class="alphabet-grid"></div>
+            </div>
+
+            <div class="alphabet-group">
+                <h3>Consonants</h3>
+                <div id="alphabetConsonantGrid" class="alphabet-grid"></div>
+            </div>
+
+        </div>
+
+        <div class="letter-detail">
+
+            <p class="eyebrow">SELECTED LETTER</p>
+
+            <div id="selectedLetter" class="selected-letter">അ</div>
+
+            <h3 id="selectedLetterType">Vowel</h3>
+
+            <p id="selectedLetterCode">
+                Unicode: U+0D05
+            </p>
+
+            <p class="letter-instruction">
+                Select another letter from the alphabet to explore it.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+        <!-- MODULE 02: SYLLABLE BUILDER -->
+
+        <section class="lesson-section" id="syllable-builder">
+
+            <div class="section-heading">
+                <p class="eyebrow">MODULE 02</p>
+                <h2>Syllable Builder</h2>
+                <p>
+                    Combine a consonant and a vowel sign to build
+                    a Malayalam syllable.
+                </p>
+            </div>
+
+            <div class="builder-layout">
+
+                <div class="builder-controls">
+
+                    <div class="builder-group">
+                        <h3>1. Choose a consonant</h3>
+                        <div id="consonantGrid" class="letter-grid"></div>
+                    </div>
+
+                    <div class="builder-group">
+                        <h3>2. Choose a vowel sign</h3>
+                        <div id="vowelSignGrid" class="sign-grid"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="syllable-result">
+
+                    <p class="eyebrow">YOUR SYLLABLE</p>
+
+                    <div id="syllableOutput" class="syllable-output">
+                        ക
+                    </div>
+
+                    <p id="syllableExplanation">
+                        Select a consonant and vowel sign.
+                    </p>
+
+                    <button id="resetBuilder" class="secondary-button">
+                        Reset
+                    </button>
+
+                    <div class="unicode-breakdown">
+                        <h3>What makes this syllable?</h3>
+                        <p id="componentBreakdown">
+                            Your selected components will appear here.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MODULE 03: CONJUNCT LAB -->
+
+ 
+<!-- MODULE 03: CONJUNCT LAB -->
+
+<section class="lesson-section" id="conjunct-lab">
+
+    <div class="section-heading">
+        <p class="eyebrow">MODULE 03</p>
+        <h2>Conjunct Lab</h2>
+        <p>
+            Explore how consonants join together using the
+            Malayalam virama, also called ചന്ദ്രക്കല.
+        </p>
+    </div>
+
+    <div class="conjunct-layout">
+
+        <div class="conjunct-controls">
+
+            <div class="builder-group">
+                <h3>1. Choose the first consonant</h3>
+                <div id="firstConsonantGrid" class="letter-grid"></div>
+            </div>
+
+            <div class="builder-group">
+                <h3>2. Choose the second consonant</h3>
+                <div id="secondConsonantGrid" class="letter-grid"></div>
+            </div>
+
+        </div>
+
+        <div class="conjunct-result">
+
+            <p class="eyebrow">YOUR CONJUNCT</p>
+
+            <div id="conjunctOutput" class="syllable-output">ക്ക</div>
+
+            <p id="conjunctExplanation">
+                ക + ് + ക = ക്ക
+            </p>
+
+            <div class="unicode-breakdown">
+                <h3>How it is formed</h3>
+                <p id="conjunctBreakdown">
+                    Consonant + virama + consonant
+                </p>
+            </div>
+
+            <button id="resetConjunct" class="secondary-button">
+                Reset
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        <!-- MODULE 04: CHILLU CORNER -->
+
+     
+<!-- MODULE 04: CHILLU CORNER -->
+
+<section class="lesson-section" id="chillu-corner">
+
+    <div class="section-heading">
+        <p class="eyebrow">MODULE 04</p>
+        <h2>Chillu Corner</h2>
+        <p>
+            Discover the special consonant forms called
+            chillu letters in Malayalam.
+        </p>
+    </div>
+
+    <div class="chillu-layout">
+
+        <div id="chilluGrid" class="chillu-grid"></div>
+
+        <div class="chillu-detail">
+
+            <p class="eyebrow">SELECTED CHILLU</p>
+
+            <div id="chilluOutput" class="selected-letter">ൺ</div>
+
+            <h3 id="chilluName">Chillu N</h3>
+
+            <p id="chilluUnicode">Unicode: U+0D7A</p>
+
+            <p id="chilluDescription">
+                Select a chillu letter to explore it.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+     
+<!-- MODULE 05: SPEED READING -->
+
+<section class="lesson-section" id="reading-game">
+
+    <div class="section-heading">
+        <p class="eyebrow">MODULE 05</p>
+        <h2>Speed Reading</h2>
+        <p>
+            Test your knowledge of Malayalam letters, syllables
+            and everyday words.
+        </p>
+    </div>
+
+    <div class="quiz-container">
+
+        <!-- INTRO SCREEN -->
+
+        <div id="quizIntro" class="quiz-screen">
+            <p class="eyebrow">YOUR CHALLENGE</p>
+            <h3>Ready to read?</h3>
+
+            <p>
+                Answer 10 questions before the 60-second timer runs out.
+                The questions become progressively harder.
+            </p>
+
+            <div class="quiz-rules">
+                <span>10 questions</span>
+                <span>60 seconds</span>
+                <span>3 levels</span>
+            </div>
+
+            <button id="startQuiz" class="primary-button">
+                Start challenge →
+            </button>
+        </div>
+
+
+        <!-- QUESTION SCREEN -->
+
+        <div id="quizGame" class="quiz-screen" hidden>
+
+            <div class="quiz-topbar">
+                <span id="questionNumber">Question 1 / 10</span>
+                <span id="quizTimer">60 seconds</span>
+            </div>
+
+            <div class="quiz-progress">
+                <div id="quizProgressBar"></div>
+            </div>
+
+            <p id="quizLevel" class="eyebrow">LEVEL 1 — LETTERS</p>
+
+            <h3 id="quizQuestion">Which letter makes the sound "ka"?</h3>
+
+            <div id="quizOptions" class="quiz-options"></div>
+
+            <p id="quizFeedback" class="quiz-feedback" aria-live="polite"></p>
+
+            <button id="nextQuestion" class="primary-button" hidden>
+                Next question →
+            </button>
+
+            <div class="quiz-stats">
+                <span>Score: <strong id="quizScore">0</strong></span>
+                <span>Streak: <strong id="quizStreak">0</strong></span>
+            </div>
+
+        </div>
+
+
+        <!-- RESULTS SCREEN -->
+
+        <div id="quizResults" class="quiz-screen" hidden>
+
+            <p class="eyebrow">CHALLENGE COMPLETE</p>
+
+            <h3 id="resultHeading">Well done!</h3>
+
+            <div id="finalScore" class="final-score">0 / 10</div>
+
+            <p id="resultMessage">
+                Your results will appear here.
+            </p>
+
+            <button id="playAgain" class="primary-button">
+                Play again ↻
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+        <!-- ABOUT -->
+
+        <section class="about-section" id="about">
+
+            <p class="eyebrow">ABOUT THIS PROJECT</p>
+
+            <h2>Understanding Malayalam, one step at a time.</h2>
+
+            <p>
+                Malayalam Script Explorer is an interactive learning
+                experience designed to help beginners understand
+                how the Malayalam writing system works.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>അക്ഷരം. — Malayalam Script Explorer</p>
+        <p>Created by Ahsan Amjad.M - hackclub member </p>
+    </footer>
+
+</body>
+</html>
